@@ -13,6 +13,28 @@ To write a Python program to check whether the given number is **even** or **odd
 
 ## 🧾 Program
 
+File: [`Question-1.py`](Question-1.py)
+
+```python
+# Module 1 - Question 1: Even or Odd Checker
+
+a = int(input("Enter a number: "))
+
+if a % 2 == 0:
+    print("EVEN")
+else:
+    print("ODD")
+```
+
 ## Output
 
+```text
+Enter a number: 8
+EVEN
+```
+
+![Question-1 Output](screenshots/Question-1.png)
+
 ## Result
+
+Thus, the Python program to check whether a given number is even or odd using conditional statements was executed successfully and the output was verified.
